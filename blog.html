@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="description" content="ExamPilot Blog — revision advice, exam preparation guides, and study tips for GCSE and A-Level students. Coming soon." />
+  <meta name="keywords" content="ExamPilot blog, revision tips, GCSE revision, A-Level study, exam preparation" />
+  <meta name="author" content="ExamPilot" />
+  <meta name="theme-color" content="#3b82f6" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://exam-pilot.co.uk/blog" />
+  <meta property="og:title" content="ExamPilot Blog — Coming Soon" />
+  <meta property="og:description" content="Revision advice and study tips for GCSE and A-Level students." />
+  <meta property="og:image" content="https://exam-pilot.co.uk/og-image.png" />
+  <meta property="og:site_name" content="ExamPilot" />
+  <meta property="og:locale" content="en_GB" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://exam-pilot.co.uk/blog" />
+  <meta name="twitter:title" content="ExamPilot Blog — Coming Soon" />
+  <meta name="twitter:description" content="Revision advice and study tips for GCSE and A-Level students." />
+  <meta name="twitter:image" content="https://exam-pilot.co.uk/og-image.png" />
+
+  <link rel="canonical" href="https://exam-pilot.co.uk/blog" />
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="dns-prefetch" href="https://scripts.simpleanalyticscdn.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .blog-hero {
+      min-height: calc(100vh - 180px);
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 80px 20px 120px;
+    }
+
+    .blog-card {
+      width: min(760px, 100%);
+      padding: 72px 48px;
+      border-radius: 32px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .blog-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(96,165,250,0.18), rgba(59,130,246,0.12) 50%, rgba(30,58,138,0.08));
+      pointer-events: none;
+    }
+
+    .blog-card-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .blog-badge {
+      display: inline-block;
+      margin-bottom: 24px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: rgba(59,130,246,0.08);
+      border: 1px solid rgba(59,130,246,0.20);
+      color: #1e3a8a;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .blog-title {
+      margin: 0;
+      font-size: clamp(42px, 7vw, 72px);
+      line-height: 1.05;
+      letter-spacing: -0.04em;
+      font-weight: 900;
+      color: var(--text);
+    }
+
+    .blog-description {
+      max-width: 520px;
+      margin: 24px auto 32px;
+      color: var(--text-muted);
+      font-size: 18px;
+      line-height: 1.65;
+    }
+
+    @media (max-width: 640px) {
+      .blog-hero {
+        min-height: calc(100vh - 150px);
+        padding: 48px 0 80px;
+      }
+
+      .blog-card {
+        padding: 48px 24px;
+        border-radius: 24px;
+      }
+
+      .blog-description {
+        font-size: 16px;
+      }
+    }
+  </style>
+  <title>ExamPilot Blog — Coming Soon</title>
+</head>
+<body>
+  <div class="page">
+    <div class="container">
+      <nav class="nav reveal" aria-label="Main navigation">
+        <a class="brand" href="/" aria-label="ExamPilot home">
+          <img class="brand-mark" src="logo.png" alt="ExamPilot logo" />
+          <span>ExamPilot</span>
+        </a>
+        <div class="nav-actions">
+          <a class="btn btn-ghost" href="/blog" aria-label="ExamPilot Blog">Blog</a>
+          <a class="btn btn-ghost" href="/about" aria-label="About ExamPilot">About</a>
+          <a class="btn btn-primary" href="https://app.exam-pilot.co.uk" target="_blank" rel="noreferrer" aria-label="Visit ExamPilot">Go to ExamPilot</a>
+        </div>
+      </nav>
+
+      <main>
+        <header class="blog-hero reveal">
+          <div class="blog-card">
+            <div class="blog-card-content">
+              <span class="blog-badge">Coming soon</span>
+              <h1 class="blog-title">The ExamPilot Blog</h1>
+              <p class="blog-description">
+                Practical revision strategies, exam preparation guides, and smarter ways to study — created for GCSE and A-Level students.
+              </p>
+              <a class="cta-button" href="/" aria-label="Return to the ExamPilot homepage">
+                <span>Back to homepage</span>
+              </a>
+            </div>
+          </div>
+        </header>
+      </main>
+
+      <footer class="footer reveal" role="contentinfo">
+        <div class="footer-links">
+          <a class="footer-link" href="/blog" aria-label="ExamPilot Blog">Blog</a>
+          <span class="footer-sep" aria-hidden="true">·</span>
+          <a class="footer-link" href="/about" aria-label="About ExamPilot">About</a>
+          <span class="footer-sep" aria-hidden="true">·</span>
+          <a class="footer-link" href="https://battle-dry-e23.notion.site/ExamPilot-Privacy-Policy-33eb8d1574ee80149366c6b61bf22675" target="_blank" rel="noreferrer">Privacy Policy</a>
+          <span class="footer-sep" aria-hidden="true">·</span>
+          <a class="footer-link" href="https://battle-dry-e23.notion.site/ExamPilot-Terms-Conditions-33eb8d1574ee80618376da8c3bfffa2e" target="_blank" rel="noreferrer">Terms &amp; Conditions</a>
+          <span class="footer-sep" aria-hidden="true">·</span>
+          <a class="footer-link" href="https://docs.google.com/forms/d/e/1FAIpQLScrEOt0UcTDSlA_6c6lybMjh0bzHm2VrYTehZHT37BqM9Yp9A/viewform?usp=dialog" target="_blank" rel="noreferrer">Feedback</a>
+          <span class="footer-sep" aria-hidden="true">·</span>
+          <a class="footer-link" href="https://support.exam-pilot.co.uk" target="_blank" rel="noreferrer">Contact Us</a>
+        </div>
+        <div class="footer-copy">
+          &copy; <span id="year"></span> ExamPilot. All rights reserved.
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+</body>
+</html>

@@ -1,10 +1,3 @@
-// Show a site-wide maintenance notice
-var maintenanceBanner = document.createElement("div");
-maintenanceBanner.className = "maintenance-banner";
-maintenanceBanner.setAttribute("role", "status");
-maintenanceBanner.textContent = "Maintenance notice: The login credentials system isn't working. We aim to have it fixed by 27th Nov 2026.";
-document.body.insertBefore(maintenanceBanner, document.body.firstChild);
-
 // Add the ExamPilot Instagram link to the shared footer
 var footerLinks = document.querySelector(".footer-links");
 if (footerLinks) {
@@ -26,7 +19,10 @@ if (footerLinks) {
 }
 
 // Set current year in footer
-document.getElementById("year").textContent = new Date().getFullYear();
+var yearElement = document.getElementById("year");
+if (yearElement) {
+  yearElement.textContent = new Date().getFullYear();
+}
 
 // Scroll reveal
 (function () {
